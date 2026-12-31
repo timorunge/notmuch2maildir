@@ -40,7 +40,7 @@ jobs:
         run: make vet
 
       - name: Run linter
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: latest
           args: --timeout=5m
